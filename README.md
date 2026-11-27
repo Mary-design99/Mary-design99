@@ -8,7 +8,7 @@ I am a **Software Engineer** passionate about building scalable, user-centric we
 
 - **Backend Frameworks:** Django, Flask
 - **Frontend & Libraries:** React.js, Responsive Web Design, UI/UX Layouts
-- **Databases & Cloud:** PostgreSQL, MySQL, Firebase
+- **Databases & Cloud:** MySQL
 - **Payment & APIs:** M-Pesa Integration (Daraja API)
 - **DevOps & Containers:** Docker
 - **Languages:** Python, JavaScript, HTML5, CSS3
